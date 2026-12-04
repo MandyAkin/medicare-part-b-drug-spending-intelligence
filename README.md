@@ -10,6 +10,8 @@ The solution integrates SQL-based data transformation, relational database desig
 
 ## Dashboard Overview
 
+![Interactive Medicare Part B Drug Spending Dashboard](Screenshot%202026-12-04%20015701.png)
+
 The interactive dashboard enables stakeholders to:
 
 - Evaluate total Medicare Part B drug spending and utilization.
@@ -19,6 +21,7 @@ The interactive dashboard enables stakeholders to:
 - Investigate spending patterns using logarithmic visualizations.
 - Dynamically switch between brand-name and generic-name analysis.
 - Filter results by reporting period, brand name, and generic name.
+
 
 ## Key Performance Indicators
 
@@ -62,6 +65,8 @@ flowchart TD
 ```
 
 ## Dimensional Data Model
+
+![Power BI Star Schema and Model Relationships](Screenshot%202026-12-04%20015728.png)
 
 A star schema was developed to support efficient analytical querying, reusable dimensions, and consistent filtering.
 
